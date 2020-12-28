@@ -1,1 +1,1 @@
-[Database Schema](/Users/chadcalcote/Documents/AppAcademy/Week16/DenVeg/documentation/notes/Screen Shot 2020-12-28 at 11.18.08 AM.png)
+[Database Schema](documentation/notes/Screen Shot 2020-12-28 at 11.18.08 AM.png)
