@@ -6,4 +6,4 @@ List of features needed for the Minimum Viable Product (MVP)
 
 ## Database Schema
 Schema of the PostgresQL database
-<br> Link: [Database-Schema](https://github.com/ChadCalcote/ChoreScore/wiki/Database-Schema)
+<br> Link: [Database-Schema](https://github.com/ChadCalcote/DenVeg/wiki/Database-Schema)
